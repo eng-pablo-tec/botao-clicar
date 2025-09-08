@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo Botão</title>
+  <style>
+    #clicar {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    #clicar:hover {
+      background-color: #45a049;
+    }
+
+    #mensagem {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <button id="clicar">Clique Aqui</button>
+  <p id="mensagem"></p> <!-- Parágrafo vazio inicialmente -->
+
+  <script>
+    const botao = document.getElementById('clicar');
+    const mensagem = document.getElementById('mensagem');
+
+    botao.addEventListener('click', () => {
+      mensagem.textContent = 'Botão clicado';
+    });
+  </script>
+</body>
+</html>
